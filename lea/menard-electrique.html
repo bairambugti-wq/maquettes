@@ -1,34 +1,116 @@
-<!DOCTYPE html><html lang="fr"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Léa, réceptionniste virtuelle pour Ménard (Yvan) Électrique</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<style>*{box-sizing:border-box}body{margin:0;font-family:'Inter',system-ui,sans-serif;color:#1d1b18;background:#f7f4ee;line-height:1.55}
-.w{max-width:760px;margin:0 auto;padding:28px 20px 120px}.top{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#7a6f60}
-h1{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:clamp(30px,6vw,46px);line-height:1.1;margin:18px 0 14px}
-h1 em{font-style:normal;color:#b4532a}.lead{font-size:18px;color:#4a443b;margin:0 0 26px}
-.try{background:#1d1b18;color:#f7f4ee;border-radius:18px;padding:24px 22px;margin:0 0 28px}
-.try h2{margin:0 0 8px;font-size:20px}.try p{margin:0 0 10px;color:#d8d1c4}.try ul{margin:8px 0 0;padding-left:18px;color:#f1c9a5}
-.try .go{display:inline-block;margin-top:14px;background:#e8763f;color:#fff;font-weight:600;padding:12px 18px;border-radius:999px;text-decoration:none}
-.card{background:#fff;border:1px solid #e6dfd2;border-radius:16px;padding:20px 22px;margin:0 0 18px}
-.card h3{margin:0 0 10px;font-size:17px}.sms{background:#e9f6ec;border-radius:14px;padding:14px 16px;font-size:15px;font-family:ui-monospace,Menlo,monospace;color:#1f3d27}
-ol{padding-left:20px;margin:0}ol li{margin:0 0 8px}.price{font-size:30px;font-weight:700;margin:4px 0}.small{font-size:13px;color:#7a6f60}
-.foot{margin-top:30px;font-size:13px;color:#7a6f60}</style></head><body><div class="w">
-<div class="top">Studio Créneau · démo préparée pour Ménard (Yvan) Électrique</div>
-<h1>Quand Yvan ne peut pas répondre, <em>Léa répond pour Ménard (Yvan) Électrique</em>.</h1>
-<p class="lead">Léa est une réceptionniste virtuelle (une IA, elle le dit). Elle décroche quand vous êtes occupé, comprend le besoin du client, prend son nom, son numéro et son adresse, puis vous envoie tout par texto.</p>
-<div class="try"><h2>Parlez-lui maintenant, comme un client</h2>
-<p>Appuyez sur le bouton d'appel en bas à droite de l'écran (autorisez le micro), puis dites par exemple :</p><ul><li>« Le disjoncteur saute sans arrêt. »</li><li>« Je veux faire installer une borne de recharge. »</li><li>« J&#x27;ai une prise qui sent le brûlé. »</li></ul>
-<p class="small" style="color:#bdb4a5;margin-top:12px">Démo : Léa utilise ici des services types de électricien. Pour Ménard (Yvan) Électrique, on la règle avec vos vrais services, vos heures et vos consignes.</p></div>
-<div class="card"><h3>Ce que vous recevez après l'appel</h3><div class="sms">DEMANDE · Julie Tremblay · 819 555-0142 · Saint-Hyacinthe · « Le disjoncteur saute sans arrêt » · rappeler avant 17 h</div>
-<p class="small" style="margin-top:10px">Exemple fictif. Vous rappelez le client quand vous voulez, avec toutes les infos.</p></div>
-<div class="card"><h3>Comment ça marche</h3><ol>
-<li>Sur votre cellulaire, vous composez un code de renvoi (1 minute) : seuls les appels que vous ne prenez pas vont à Léa.</li>
-<li>Léa répond au nom de Ménard (Yvan) Électrique, 24 h sur 24, en français ou en anglais.</li>
-<li>Vous recevez un texto avec le résumé, et vous gardez vos clients au lieu de les perdre.</li></ol></div>
-<div class="card"><h3>Prix</h3><div class="price">79 € / mois <span class="small">plus taxes</span></div>
-<p style="margin:0">3 jours d'essai gratuits sur votre vraie ligne. Vous payez seulement si Léa vous a été utile. 100 minutes d'appels incluses par mois, sans engagement, sans frais d'installation (normalement 149 €, offerts aux premiers clients).</p></div>
-<div class="card"><h3>On l'essaie ?</h3><p style="margin:0">Répondez simplement au courriel que vous avez reçu. Je règle Léa pour Ménard (Yvan) Électrique et je vous guide pour le renvoi d'appel.</p></div>
-<div class="foot">Bairam · Studio Créneau, 148 avenue de Malakoff, 75116 Paris, France. Les appels sont transcrits seulement pour vous transmettre la demande, puis effacés après 30 jours.</div>
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#122236">
+<title>Léa répond pour Ménard (Yvan) Électrique</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<style>
+:root{--night:#122236;--night2:#1b3150;--go:#22b26b;--go-d:#178a52;--stop:#e5484d;--paper:#eef1ec;--ink:#14202e;--mut:#5a6878;--line:#d5dbd3}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.55 'Source Sans 3',system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,.price{font-family:'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.015em}
+.hero{background:radial-gradient(120% 80% at 50% 0%,var(--night2),var(--night) 70%);color:#fff;min-height:100svh;display:flex;flex-direction:column;align-items:center;text-align:center;padding:28px 22px 36px}
+.for{font-size:15px;color:#a9b8ca;margin:0}
+.hero h1{font-weight:700;font-size:clamp(30px,7.4vw,50px);line-height:1.08;margin:18px auto 12px;max-width:15em}
+.hero .sub{color:#c9d4e2;font-size:18px;max-width:30em;margin:0 auto}
+.dial{margin:34px 0 14px;display:flex;flex-direction:column;align-items:center;gap:14px}
+#call{position:relative;width:148px;height:148px;border-radius:50%;border:0;background:var(--go);color:#fff;cursor:pointer;display:grid;place-items:center;box-shadow:0 14px 40px rgba(34,178,107,.45);transition:transform .15s,background .2s}
+#call:hover{transform:scale(1.04)}#call:active{transform:scale(.97)}
+#call:focus-visible{outline:4px solid #fff;outline-offset:5px}
+#call svg{width:60px;height:60px}
+#call::before{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px solid rgba(34,178,107,.55);animation:ring 2.2s ease-out infinite}
+#call.on{background:var(--stop);box-shadow:0 14px 40px rgba(229,72,77,.45)}#call.on::before{border-color:rgba(255,255,255,.35)}
+#call.on svg{transform:rotate(135deg)}#call.wait{opacity:.75;cursor:progress}
+@keyframes ring{0%{transform:scale(.92);opacity:1}100%{transform:scale(1.35);opacity:0}}
+@media (prefers-reduced-motion:reduce){#call::before{animation:none}}
+.label{font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:22px}
+#state{color:#a9b8ca;font-size:15px;min-height:1.5em}
+.try{margin:18px auto 0;max-width:30em;color:#c9d4e2;font-size:16px}
+.try b{color:#fff;font-weight:600}
+.tips{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.tips li{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 13px;font-size:15px;color:#e6edf5}
+#live{width:100%;max-width:520px;margin:22px auto 0;text-align:left;display:none;max-height:38vh;overflow:auto}
+#live.show{display:block}
+.m{padding:10px 14px;border-radius:16px;margin:8px 0;max-width:85%;font-size:16px;line-height:1.4}
+.m.ai{background:#fff;color:var(--ink);border-bottom-left-radius:4px}
+.m.me{background:var(--go-d);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.fine{font-size:13px;color:#8597ad;margin-top:auto;padding-top:26px;max-width:34em}
+main{max-width:640px;margin:0 auto;padding:56px 22px 40px}
+section{margin:0 0 56px}
+h2{font-weight:700;font-size:clamp(26px,5.4vw,34px);line-height:1.15;margin:0 0 16px}
+p{margin:0 0 12px}.mut{color:var(--mut)}
+.phone{background:#fff;border:1px solid var(--line);border-radius:28px;padding:18px 16px 22px;max-width:360px}
+.phone .who{font-size:13px;color:var(--mut);text-align:center;margin:0 0 12px}
+.bubble{background:#e9edf2;border-radius:18px 18px 18px 6px;padding:12px 14px;font-size:16px;line-height:1.45}
+.bubble strong{display:block}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:0}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 18px 48px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:600;font-size:15px}
+.deal{border-top:2px solid var(--ink);padding-top:22px}
+.price{font-size:44px;font-weight:700;line-height:1;margin:6px 0 10px}.price small{font:400 16px 'Source Sans 3',sans-serif;color:var(--mut)}
+.again{display:inline-flex;align-items:center;gap:10px;background:var(--go);color:#fff;border:0;border-radius:999px;padding:14px 22px;font:600 17px 'Source Sans 3',sans-serif;cursor:pointer}
+.again:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+footer{font-size:13px;color:var(--mut);max-width:640px;margin:0 auto;padding:0 22px 40px}
+</style></head><body>
+<header class="hero">
+<p class="for">Démo préparée pour Ménard (Yvan) Électrique, Saint-Hyacinthe</p>
+<h1>Un client appelle Ménard (Yvan) Électrique. Yvan est sur un chantier.</h1>
+<p class="sub">Léa, la réceptionniste virtuelle, répond à sa place. Appelez-la comme si vous étiez ce client.</p>
+<div class="dial">
+<button id="call" type="button" aria-label="Appeler Léa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg></button>
+<span class="label" id="lab">Appeler Léa</span>
+<span id="state" role="status" aria-live="polite">Gratuit, 1 minute, depuis ce téléphone ou cet ordinateur</span>
 </div>
-<elevenlabs-convai agent-id="agent_8501ma5nb3djewevmaznc4cdy3sw" dynamic-variables='{&quot;entreprise&quot;: &quot;Ménard (Yvan) Électrique&quot;, &quot;metier&quot;: &quot;électricien&quot;, &quot;secteur&quot;: &quot;Saint-Hyacinthe&quot;, &quot;responsable&quot;: &quot;Yvan&quot;, &quot;services&quot;: &quot;électricité résidentielle : pannes, panneau électrique, prises et éclairage, borne de recharge, dépannage&quot;, &quot;horaires&quot;: &quot;du lundi au vendredi en journée ; les urgences sont transmises tout de suite&quot;}'></elevenlabs-convai>
-<script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
+<div class="try"><b>Dites par exemple :</b><ul class="tips"><li>« Le disjoncteur saute sans arrêt. »</li><li>« Je veux faire installer une borne de recharge. »</li><li>« J&#x27;ai une prise qui sent le brûlé. »</li></ul></div>
+<div id="live" aria-live="polite"></div>
+<p class="fine">Léa dit qu'elle est une IA. Pour cette démo, elle utilise des services types de électricien ; pour Ménard (Yvan) Électrique, on la règle avec vos vrais services et vos heures. L'appel est transcrit pour la démo, puis effacé.</p>
+</header>
+<main>
+<section>
+<h2>Après l'appel, Yvan reçoit ce texto</h2>
+<div class="phone"><p class="who">Texto de Léa, il y a 1 min</p>
+<div class="bubble"><strong>Urgence : Julie Tremblay, 819 555-0142</strong>Saint-Hyacinthe. « Le disjoncteur saute sans arrêt ». Préfère être rappelée avant 17 h.</div></div>
+<p class="mut" style="margin-top:12px">Exemple fictif. Vous rappelez quand vous voulez, avec tout en main.</p>
+</section>
+<section>
+<h2>Comment ça marche</h2>
+<ol class="steps">
+<li>Sur votre cellulaire, vous composez un code de renvoi (1 minute). Seuls les appels que vous ne prenez pas vont à Léa.</li>
+<li>Léa répond au nom de Ménard (Yvan) Électrique, 24 h sur 24, en français ou en anglais.</li>
+<li>Vous recevez un texto avec le résumé. Vous gardez le client au lieu de le perdre.</li></ol>
+</section>
+<section class="deal">
+<h2>Essayez 3 jours sur votre vraie ligne</h2>
+<div class="price">79 €<small> / mois plus taxes</small></div>
+<p>Vous payez seulement si Léa vous a été utile. 100 minutes d'appels incluses par mois, sans engagement. Installation offerte aux premiers clients (normalement 149 €).</p>
+<p>Pour l'essayer, répondez simplement au courriel. Je règle Léa pour Ménard (Yvan) Électrique et je vous guide pour le renvoi d'appel.</p>
+<button class="again" type="button" onclick="window.scrollTo({top:0,behavior:'smooth'});document.getElementById('call').focus()"><svg width=20 height=20 viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg>Rappeler Léa</button>
+</section>
+</main>
+<footer>Bairam, Studio Créneau, 148 avenue de Malakoff, 75116 Paris, France. Les appels sont transcrits seulement pour vous transmettre la demande, puis effacés après 30 jours.</footer>
+<script>const AGENT="agent_8501ma5nb3djewevmaznc4cdy3sw",DV={"entreprise": "Ménard (Yvan) Électrique", "metier": "électricien", "secteur": "Saint-Hyacinthe", "responsable": "Yvan", "services": "électricité résidentielle : pannes, panneau électrique, prises et éclairage, borne de recharge, dépannage", "horaires": "du lundi au vendredi en journée ; les urgences sont transmises tout de suite"};
+const btn=document.getElementById('call'),st=document.getElementById('state'),lab=document.getElementById('lab'),live=document.getElementById('live');
+let conv=null,busy=false,Conv=null;
+function say(t){st.textContent=t}
+function fb(){if(document.querySelector('elevenlabs-convai'))return;const w=document.createElement('elevenlabs-convai');w.setAttribute('agent-id',AGENT);w.setAttribute('dynamic-variables',JSON.stringify(DV));document.body.appendChild(w);const s=document.createElement('script');s.src='https://unpkg.com/@elevenlabs/convai-widget-embed';s.async=true;document.body.appendChild(s)}
+function add(txt,who){const d=document.createElement('div');d.className='m '+who;d.textContent=txt;live.appendChild(d);live.classList.add('show');live.scrollTop=live.scrollHeight}
+async function lib(){if(Conv)return Conv;const m=await import('https://cdn.jsdelivr.net/npm/@elevenlabs/client@0/+esm');Conv=m.Conversation;return Conv}
+function idle(msg){conv=null;busy=false;btn.classList.remove('on','wait');btn.setAttribute('aria-label','Appeler Léa');lab.textContent='Appeler Léa';say(msg||'')}
+btn.addEventListener('click',async()=>{
+ if(busy)return;
+ if(conv){busy=true;say('Fin de l’appel…');try{await conv.endSession()}catch(e){}idle('Appel terminé. Vous pouvez rappeler quand vous voulez.');return}
+ busy=true;btn.classList.add('wait');say('Autorisez le micro pour parler à Léa…');
+ try{await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){btn.classList.remove('wait');busy=false;say('Le micro est bloqué. Autorisez-le dans votre navigateur, puis appuyez de nouveau.');return}
+ say('Connexion…');
+ try{
+  const C=await lib();
+  conv=await C.startSession({agentId:AGENT,connectionType:'websocket',dynamicVariables:DV,
+   onConnect:()=>{btn.classList.remove('wait');btn.classList.add('on');btn.setAttribute('aria-label','Raccrocher');lab.textContent='Raccrocher';say('Léa décroche…');busy=false},
+   onDisconnect:()=>{if(conv)idle('Appel terminé. Vous pouvez rappeler quand vous voulez.')},
+   onModeChange:(m)=>{if(conv)say(m.mode==='speaking'?'Léa parle…':'À vous, parlez normalement.')},
+   onMessage:(m)=>{if(m&&m.message)add(m.message,m.source==='user'?'me':'ai')},
+   onError:()=>{idle('La ligne a coupé. Appuyez pour rappeler.')}});
+ }catch(e){console.log(e);idle('Connexion directe impossible : utilisez le bouton « Démarrer un appel » en bas à droite.');fb()}
+});
+</script>
 </body></html>
