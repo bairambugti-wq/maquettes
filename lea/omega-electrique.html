@@ -180,13 +180,16 @@ $('decline').onclick=()=>{$('ringNote').textContent='Pas de souci. Appuyez sur A
 $('again').onclick=()=>{$('tx').innerHTML='';$('timer').textContent='Connexion…';show(vRing);hint.textContent='Appuyez sur Accepter, puis autorisez le micro. Gratuit, 1 minute.'};
 $('hang').onclick=async()=>{if(!conv){finish();return}const c=conv;try{await c.endSession()}catch(e){}finish()};
 $('accept').onclick=async()=>{
- if(busy)return;busy=true;$('ringNote').textContent='Autorisez le micro pour parler à Léa…';
+ if(busy)return;
+ const K='lea_calls_'+new Date().toISOString().slice(0,10);let n=0;try{n=+localStorage.getItem(K)||0}catch(e){}
+ if(n>=3){$('ringNote').textContent="Vous avez déjà essayé Léa 3 fois aujourd'hui. Pour l'avoir sur votre ligne, répondez au courriel.";return}
+ busy=true;$('ringNote').textContent='Autorisez le micro pour parler à Léa…';
  try{await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){busy=false;$('ringNote').textContent='Le micro est bloqué. Autorisez-le dans votre navigateur, puis appuyez sur Accepter.';return}
  show(vCall);$('timer').textContent='Connexion…';
  try{
   const {Conversation}=await import('https://cdn.jsdelivr.net/npm/@elevenlabs/client@0/+esm');
   conv=await Conversation.startSession({agentId:AGENT,connectionType:'websocket',dynamicVariables:DV,
-   onConnect:()=>{t0=Date.now();$('timer').textContent='00:00';tick=setInterval(()=>{$('timer').textContent=fmt(Math.round((Date.now()-t0)/1000))},1000)},
+   onConnect:()=>{try{localStorage.setItem(K,n+1)}catch(e){}t0=Date.now();$('timer').textContent='00:00';tick=setInterval(()=>{$('timer').textContent=fmt(Math.round((Date.now()-t0)/1000))},1000)},
    onMessage:m=>{if(m&&m.message)add(m.message,m.source==='user'?'me':'ai')},
    onDisconnect:()=>{if(conv)finish()},
    onError:()=>{if(conv)finish()}});
